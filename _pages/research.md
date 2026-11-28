@@ -34,7 +34,7 @@ Many households in developing countries are still unelectrified despite living n
 </div>
 
 <div class="paper">
-<div class="paper-title"><b><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5459197">Reallocation under Rationing: Evidence from Electricity Outages in South Africa</a></b> with Rowan Clarke, Christopher Eaglin, and Jun Wong</div>
+<div class="paper-title"><b><a href="{{ '/assets/pdf/Reallocation_under_Rationing.pdf' | relative_url }}">Reallocation under Rationing: Evidence from Electricity Outages in South Africa</a></b> with Rowan Clarke, Christopher Eaglin, and Jun Wong</div>
 <div class="paper-links">[<a href="https://www.hbs.edu/faculty/Pages/item.aspx?num=68921">HBS WP Series</a>] [<a href="https://econrsa.org/publications/firm-adaptation-and-reallocation-under-rationing-evidence-from-south-africa/">ERSA WP Series</a>] [<a href="https://econrsa.org/videos/firm-allocation-and-reallocation-under-rationing-evidence-from-south-africa-zachary-kuloszewski/">conference video</a>]</div>
 <details class="abstract-toggle">
 <summary>abstract</summary>
